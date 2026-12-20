@@ -402,6 +402,7 @@ textarea{font:inherit;width:100%;padding:.6em .7em;border:1px solid #8d99a1;bord
 .tema{align-self:flex-start;border-radius:99px;padding:3px 12px;font-size:.78rem;font-weight:800;margin-bottom:14px}
 .rejilla{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
 @media (min-width:621px) and (max-width:1120px){.cabecera nav a{padding-inline:8px;font-size:.92rem}}
+@media (min-width:621px) and (max-width:860px){.cabecera nav a.boton{position:absolute;right:20px;top:12px}}
 
 /* ===== Descuento, espera, cotización, devolución y productos ===== */
 .metodos{grid-template-columns:repeat(5,1fr)}
@@ -735,3 +736,68 @@ details.guia{position:relative}
 .asis-pie{margin:0;padding:2px 14px 10px;font-size:.78rem;line-height:1.35;color:var(--gris);text-align:center}
 @media (max-width:560px){.asis{right:0;left:0;bottom:0;width:auto;height:min(94dvh,100dvh - 24px);border-radius:20px 20px 0 0}.asis-abierta{overflow:hidden}.asis-abrir{right:12px;bottom:12px}}
 @media print{.asis,.asis-abrir{display:none}}
+
+/* ---- novedades del SAR y guía de honorarios ---- */
+.nov-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;padding:10px 20px;background:var(--oro-suave);color:#3d2f04;text-decoration:none;font-size:.95rem;text-align:center;line-height:1.35}
+.nov-barra>b{white-space:nowrap;color:var(--petroleo)}
+.nov-barra:hover>b{text-decoration:underline}
+.nov-barra .nov-cuenta{background:var(--petroleo);color:#fff}
+.nov-aviso{border-left:4px solid var(--oro);background:var(--crema);border-radius:0 12px 12px 0;padding:14px 18px;margin:0 0 22px;font-size:.95rem;max-width:80ch}
+.blanca .nov-aviso{background:#fbf8ee}
+.nov-saltos{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.nov-saltos a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--linea);border-radius:99px;background:var(--papel);color:var(--petroleo);text-decoration:none;font-weight:600;font-size:.93rem}
+.nov-saltos a:hover{border-color:var(--petroleo)}
+.nov-junto{white-space:nowrap}
+.titular .entrada{margin-inline:auto}
+@media (min-width:621px){.titular+.nov-aviso{margin-inline:auto}.titular~.nov-saltos{justify-content:center}}
+.nov-tipo{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;vertical-align:.1em;background:#e4f1ff;color:#17406b}
+.nov-tipo.norma{background:var(--verde-suave);color:#0a5249}
+.nov-tipo.noticia{background:#eee9ff;color:#46368a}
+.nov-cuenta{display:inline-block;border-radius:99px;padding:2px 12px;font-size:.8rem;font-weight:700;background:var(--oro-suave);color:#4c3b05;white-space:nowrap;vertical-align:.15em}
+.nov-cuenta:empty{display:none}
+.nov-contador{margin:0}
+.nov-contador .nov-cuenta{font-size:.95rem;padding:5px 16px}
+.nov-plazos{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.nov-plazos li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 20px;align-items:start;background:var(--papel);border:1px solid var(--linea);border-radius:var(--r);padding:20px;box-shadow:var(--sombra)}
+.nov-plazos li.nov-paso{opacity:.62}
+.nov-plazos li.nov-paso .nov-cuenta{background:var(--linea);color:var(--gris)}
+.nov-plazos li.sin-fecha{border-style:dashed;box-shadow:none;background:transparent}
+.nov-fecha{font-weight:700;color:var(--gris);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;line-height:1.1;text-align:center;border-right:1px solid var(--linea);padding-right:14px}
+.nov-fecha span{display:block;font-size:2.3rem;color:var(--petroleo);letter-spacing:0;font-weight:800;margin-bottom:2px}
+.nov-plazos h3,.nov-pasos h3{margin:0 0 .35em}
+.nov-plazos p,.nov-pasos p{margin:0 0 .5em}
+.nov-meta{font-size:.86rem;color:var(--gris);margin:0}
+.nov-meta .nov-tipo{margin-right:2px}
+.nov-tipos{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:6px;font-size:.92rem;color:var(--gris)}
+.nov-lista{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.nov-item{background:var(--papel);border:1px solid var(--linea);border-radius:var(--r);padding:20px;display:flex;flex-direction:column}
+.nov-item h3{margin:.55em 0 .35em;font-size:1.05rem}
+.nov-item>p:not(.nov-cabeza):not(.nov-meta){font-size:.96rem}
+.nov-item .nov-meta{margin-top:auto;padding-top:6px}
+.nov-cabeza{display:flex;gap:10px;align-items:center;margin:0;font-size:.86rem;color:var(--gris)}
+.nov-rumores{margin:0;display:grid;gap:12px}
+.nov-rumores div{background:var(--papel);border:1px solid var(--linea);border-left:4px solid var(--rojo);border-radius:0 var(--r) var(--r) 0;padding:16px 18px}
+.nov-rumores dt{font-weight:700;color:var(--petroleo);margin-bottom:6px}
+.nov-rumores dd{margin:0}
+.nov-veredicto{display:inline-block;background:var(--rojo-suave);color:var(--rojo);border-radius:99px;padding:1px 10px;font-size:.78rem;font-weight:800;margin-right:4px}
+.nov-enlaces{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0}
+.nov-enlaces a{min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.nov-toca .tarjeta.si{border-top:4px solid var(--verde)}
+.nov-toca .tarjeta.no{border-top:4px solid var(--oro)}
+.nov-oficio{scroll-margin-top:20px}
+.nov-oficio:target{border-color:var(--oro);box-shadow:0 0 0 3px var(--oro-suave),var(--sombra)}
+.nov-oficio .nov-meta{border-top:1px solid var(--linea);padding-top:10px;margin-top:10px}
+.nov-pasos{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px;counter-reset:np}
+.nov-pasos li{counter-increment:np;display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;align-items:start;border:1px solid var(--linea);border-radius:var(--r);padding:16px 18px;background:var(--crema)}
+.nov-cuando{font-weight:800;color:var(--verde);font-size:.9rem}
+.nov-cuando::before{content:counter(np) ". ";color:var(--gris)}
+@media (max-width:620px){
+.nov-plazos li{grid-template-columns:minmax(0,1fr);padding:16px}
+.nov-fecha{text-align:left;border-right:0;padding-right:0;display:flex;align-items:baseline;gap:8px}
+.nov-fecha span{display:inline;font-size:1.7rem;margin:0}
+.nov-pasos li{grid-template-columns:minmax(0,1fr)}
+.nov-barra{justify-content:flex-start;text-align:left;font-size:.9rem;padding:10px 16px}
+.nov-saltos{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.nov-saltos a{white-space:nowrap}
+}
+@media print{.nov-barra,.nov-saltos{display:none}}
