@@ -892,4 +892,8 @@ details.guia{position:relative}
 .sitio .asis-abrir{background:var(--primario);border:1px solid #ffffff33;box-shadow:0 14px 34px -10px #2563d6cc}
 .sitio .asis-abrir:hover:not(:disabled){background:var(--primario-2);border-color:#ffffff59}
 .sitio .asis-abrir svg{stroke:#fff}
+/* fondo vivo (fondo.js): red de puntos detrás de la cabecera */
+.con-fondo{position:relative;isolation:isolate;overflow:hidden}
+.fondo-vivo{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;mask-image:linear-gradient(#000 62%,transparent 98%)}
+@media print{.fondo-vivo{display:none}}
 @media print{.sitio{--fondo:#fff;--tinta:#17232c;--petroleo:#102b3f;--gris:#55646f;background:#fff;color:#17232c}}
